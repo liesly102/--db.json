@@ -1,0 +1,82 @@
+{
+  "personagens": [
+    {
+      "id": 1,
+      "nome": "Kratos",
+      "origem": "Esparta",
+      "titulo": "Fantasma de Esparta",
+      "armaPrincipal": "Lâminas do Caos",
+      "primeiraAparicao": "God of War (2005)",
+      "aliados": ["Athena", "Pandora"],
+      "inimigos": ["Ares", "Zeus", "Hades"],
+      "img": "https://upload.wikimedia.org/wikipedia/en/5/5d/Kratos_God_of_War.png"
+    },
+    {
+      "id": 2,
+      "nome": "Ares",
+      "origem": "Olimpo",
+      "titulo": "Deus da Guerra",
+      "armaPrincipal": "Espada Colossal",
+      "primeiraAparicao": "God of War (2005)",
+      "aliados": ["Zeus"],
+      "inimigos": ["Kratos"],
+      "img": "https://static.wikia.nocookie.net/godofwar/images/ares.png"
+    },
+    {
+      "id": 3,
+      "nome": "Athena",
+      "origem": "Olimpo",
+      "titulo": "Deusa da Sabedoria",
+      "armaPrincipal": "Magia e Orientação",
+      "primeiraAparicao": "God of War (2005)",
+      "aliados": ["Kratos"],
+      "inimigos": ["Poseidon"],
+      "img": "https://static.wikia.nocookie.net/godofwar/images/athena.png"
+    },
+    {
+      "id": 4,
+      "nome": "Zeus",
+      "origem": "Olimpo",
+      "titulo": "Rei dos Deuses",
+      "armaPrincipal": "Relâmpagos",
+      "primeiraAparicao": "God of War II (2007)",
+      "aliados": ["Hera", "Poseidon"],
+      "inimigos": ["Kratos"],
+      "img": "https://static.wikia.nocookie.net/godofwar/images/zeus.png"
+    },
+    {
+      "id": 5,
+      "nome": "Hades",
+      "origem": "Submundo",
+      "titulo": "Senhor do Submundo",
+      "armaPrincipal": "Elmo da Invisibilidade",
+      "primeiraAparicao": "God of War III (2010)",
+      "aliados": ["Zeus"],
+      "inimigos": ["Kratos"],
+      "img": "https://static.wikia.nocookie.net/godofwar/images/hades.png"
+    }
+  ],
+  "jogos": [
+    { "id": 1, "titulo": "God of War (2005)", "plataforma": "PS2" },
+    { "id": 2, "titulo": "God of War II (2007)", "plataforma": "PS2" },
+    { "id": 3, "titulo": "God of War III (2010)", "plataforma": "PS3" },
+    { "id": 4, "titulo": "God of War: Ascension (2013)", "plataforma": "PS3" }
+  ],
+  "armas": [
+    { "id": 1, "nome": "Lâminas do Caos", "portador": "Kratos" },
+    { "id": 2, "nome": "Espada de Ares", "portador": "Ares" },
+    { "id": 3, "nome": "Relâmpagos de Zeus", "portador": "Zeus" },
+    { "id": 4, "nome": "Elmo de Hades", "portador": "Hades" }
+
+    }
+  ],
+  "jogos": [
+    { "id": 1, "titulo": "God of War (2005)", "plataforma": "PS2" },
+    { "id": 2, "titulo": "God of War II (2007)", "plataforma": "PS2" },
+    { "id": 3, "titulo": "God of War III (2010)", "plataforma": "PS3" },
+    { "id": 4, "titulo": "God of War: Ascension (2013)", "plataforma": "PS3" },
+    { "id": 5, "titulo": "God of War (2018)", "plataforma": "PS4" },
+    { "id": 6, "titulo": "God of War Ragnarök (2022)", "plataforma": "PS4/PS5" }
+  ]
+}
+ 
